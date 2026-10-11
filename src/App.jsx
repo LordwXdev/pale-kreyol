@@ -9,6 +9,7 @@ import Navigation from "./components/Navigation.jsx";
 import XPBar, { XPNotification } from "./components/XPBar.jsx";
 import LessonCompleteModal from "./components/LessonCompleteModal.jsx";
 
+
 import HomeView from "./views/HomeView.jsx";
 import LessonsView from "./views/LessonsView.jsx";
 import LessonView from "./views/LessonView.jsx";
