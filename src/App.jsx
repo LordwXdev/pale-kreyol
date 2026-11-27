@@ -68,6 +68,7 @@ export default function App() {
   return <MainLearningApp user={user} profile={profile} />;
 }
 
+
 // ─────────────────────────────────────────────────────────────────────────────
 function MainLearningApp({ user, profile }) {
   const { isAdmin } = useAuth();
